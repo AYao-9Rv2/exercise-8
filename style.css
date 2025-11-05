@@ -1,0 +1,14 @@
+body {
+    background-color: #581516;
+    color: #F9F9F9;
+}
+
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
